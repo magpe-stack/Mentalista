@@ -542,3 +542,5 @@ body:not(.light) .node[data-color="slate"] .list-line{fill:var(--node-ink)!impor
 .node.emoji-node rect.emoji-hit{fill:transparent!important;stroke:transparent!important;pointer-events:all}.node.emoji-node.selected rect.emoji-hit{stroke:var(--accent)!important;stroke-dasharray:4 3;stroke-width:1.5px}.node.emoji-node .simple-port{opacity:1;pointer-events:all}@media print{.node.emoji-node rect.emoji-hit{stroke:none!important}.node.emoji-node .node-port{display:none!important}}
 
 .visual-dialog[open]{display:flex;flex-direction:column;max-height:85dvh;overflow:hidden;gap:8px}.visual-controls,.visual-footer{flex:none}.visual-controls h2{margin:0 0 8px}.visual-grid{overflow:auto;min-height:0;flex:1;margin:0;padding:4px;align-content:start;overscroll-behavior:contain}.visual-pages button,.visual-footer form button{padding:8px 12px;border:1px solid var(--border);border-radius:8px;background:var(--panel);color:var(--text);cursor:pointer}.visual-pages button:disabled{opacity:.45;cursor:default}.visual-footer form{margin-top:8px}.visual-pages span{font-size:.85rem;text-align:center}
+
+.visual-icon{filter:drop-shadow(0 0 1px #fff) drop-shadow(0 0 1px #fff)}
