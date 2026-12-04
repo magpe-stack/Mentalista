@@ -152,7 +152,7 @@ O Mentalista permite reposicionar nós livremente e manter determinadas caixas f
 
 Selecione a caixa, arraste-a pelo Palco e observe a mudança de posição. Para evitar deslocamentos involuntários, utilize o comando de fixação quando disponível. Para repetir uma estrutura, escolha Duplicar nó ou Duplicar ramificação. Revise os títulos e metadados copiados para não confundir original e duplicata.
 
-Abra Camadas no menu rápido. Cada elemento possui uma linha própria; arraste pela alça ou use as setas para alterar a ordem visual. O topo representa o primeiro plano. O painel não bloqueia o mapa.
+Abra Camadas no menu rápido. Cada elemento possui uma linha própria; arraste pela alça ou use as setas para alterar a ordem visual. O topo representa o primeiro plano. O painel não bloqueia o mapa. Para reunir elementos, selecione-os no mapa e use o botão de novo grupo. A seta junto ao nome recolhe ou expande a pasta; o olho e o cadeado controlam seus elementos em conjunto. O botão de adição na pasta recebe a seleção, e a seta de saída retira elementos ou dissolve a pasta sem apagar o conteúdo.
 
 Use os controles de visibilidade e bloqueio de cada linha. Clique no nome para selecionar um elemento disponível; clique duas vezes para nomear sua camada. A hierarquia é guardada no projeto e pode ser desfeita.
 
