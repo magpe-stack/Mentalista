@@ -152,7 +152,7 @@ O Mentalista permite reposicionar nós livremente e manter determinadas caixas f
 
 Selecione a caixa, arraste-a pelo Palco e observe a mudança de posição. Para evitar deslocamentos involuntários, utilize o comando de fixação quando disponível. Para repetir uma estrutura, escolha Duplicar nó ou Duplicar ramificação. Revise os títulos e metadados copiados para não confundir original e duplicata.
 
-Para controlar a sobreposição, selecione um ou mais elementos e abra Profundidade (ícone de camadas) no menu rápido. Use Trazer para frente, Avançar uma posição, Recuar uma posição ou Enviar para trás. A ordem relativa dos elementos selecionados é preservada; suas posições e conexões não mudam. A alteração pode ser desfeita e é salva no projeto.
+Para controlar a sobreposição, selecione um ou mais elementos e abra Camadas ou Profundidade no menu rápido. O painel lateral permanece aberto sem bloquear o mapa, acima do minimapa. Use Trazer para frente, Avançar uma posição, Recuar uma posição ou Enviar para trás. A ordem relativa dos elementos selecionados é preservada; suas posições e conexões não mudam. A alteração pode ser desfeita e é salva no projeto.
 
 Abra Camadas no menu rápido para criar e renomear camadas, escolher a camada ativa e alterar sua ordem com as setas. As camadas superiores aparecem à frente das inferiores. Novos elementos entram na camada ativa; duplicatas preservam a camada original. Os comandos de profundidade atuam dentro de cada camada. Mapas antigos começam na camada Principal.
 
