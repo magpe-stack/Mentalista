@@ -115,6 +115,9 @@ Use Insert para um novo nó, Tab para um filho e Enter para um irmão, desde que
 
 O nó simples é uma caixa compacta que exibe apenas o título, sem rodapé de botões. Crie-o pelo botão Simples na barra inferior ou por Editar → Criar → Nó simples. O novo nó abre diretamente para digitação. Dê duplo clique ou use Editar na barra inferior para alterar o título dentro da própria caixa. Enter ou um clique fora confirma; Esc cancela. A caixa acompanha o texto e a porta de conexão fica oculta durante a edição. Selecione a caixa para revelar a porta de conexão. Use Duplicar, ao lado de Editar na barra inferior, para copiar qualquer tipo de caixa selecionada, sem copiar seus elos. Em Editar → Edição, use Alternar nó simples / convencional para mudar a apresentação sem alterar o conteúdo, a posição ou os elos. Descrições e anexos permanecem nos dados, mas não são exibidos na caixa simples; converta-a novamente para consultar os anexos no mapa. Use Recolher / expandir ramificação para controlar os descendentes. As cores acompanham o tema e podem ser personalizadas.
 
+A Biblioteca Visual, acessível pelo botão Emojis na barra inferior, permite pesquisar símbolos por categoria e inserir um emoji no título da caixa selecionada ou criar um nó simples com o símbolo. Escolha o modo de animação: desativado, contínuo, ao passar o mouse ou ao clicar. A animação é um efeito visual de pulsação aplicado aos emojis nativos do dispositivo; os símbolos são preservados no título e no JSON. A preferência de animação é local.
+
+
 ### Cuidados e observações
 
 A exclusão pode remover conexões associadas. Confira a seleção antes de usar Delete. Para recuperar alterações recentes, use Desfazer; para estados antigos ou após fechar o aplicativo, consulte Histórico de alterações.
