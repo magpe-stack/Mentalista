@@ -548,3 +548,5 @@ body:not(.light) .node[data-color="slate"] .list-line{fill:var(--node-ink)!impor
 #quickNote[hidden],#quickImage[hidden]{display:none!important}
 
 .node .simple-resize-handle{fill:var(--accent);stroke:white;stroke-width:1.5;pointer-events:all;touch-action:none}.simple-scroll-content{height:100%;width:100%;box-sizing:border-box;overflow:auto;scrollbar-width:thin;scrollbar-color:#8888 transparent;font-family:var(--node-font,Arial),sans-serif;font-size:var(--node-font-size,15px);letter-spacing:var(--node-letter-spacing,0px);font-weight:400;line-height:1.4;text-align:center;overflow-wrap:anywhere;white-space:pre-wrap;color:var(--node-ink,var(--text,#263143));display:flex;flex-direction:column}.simple-scroll-content>div{margin:auto 0;flex-shrink:0}.inline-simple-editor{overflow:auto;scrollbar-width:thin}@media print{.simple-resize-handle{display:none!important}}
+
+.depth-actions{display:grid;gap:8px;padding:12px 0}.depth-actions button{text-align:left;padding:12px;border:1px solid var(--border);border-radius:8px;background:var(--panel);color:var(--text)}#quickDepth svg{flex:none}
