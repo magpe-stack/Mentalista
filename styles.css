@@ -530,4 +530,7 @@ body:not(.light) .node[data-color="slate"] .list-line{fill:var(--node-ink)!impor
   html.mentalista-mobile-platform .mobile-compatibility-logo{width:50px;height:50px}
 }
 
-.node.simple-node .simple-label{pointer-events:none;font-family:var(--node-font,Arial),sans-serif;font-size:var(--node-font-size,15px);letter-spacing:var(--node-letter-spacing,0px);font-weight:600}.node.simple-node .simple-port{opacity:1;pointer-events:all}
+.node.simple-node .simple-label{pointer-events:none;font-family:var(--node-font,Arial),sans-serif;font-size:var(--node-font-size,15px);letter-spacing:var(--node-letter-spacing,0px);font-weight:400}.node.simple-node .simple-port{opacity:1;pointer-events:all}
+
+.inline-simple-editor{position:fixed;z-index:9999;resize:none;overflow:hidden;background:transparent;border:2px solid var(--accent);border-radius:12px;text-align:center;padding:8px 10px;line-height:1.4;font-weight:400;outline:none;box-sizing:border-box;letter-spacing:var(--node-letter-spacing,0px)}
+.toolbar.has-selection{max-width:calc(100vw - 20px);overflow-x:auto}.toolbar button{flex-shrink:0}.toolbar button:disabled{opacity:.4;cursor:default}
