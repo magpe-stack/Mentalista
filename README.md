@@ -154,6 +154,8 @@ Selecione a caixa, arraste-a pelo Palco e observe a mudança de posição. Para 
 
 Para controlar a sobreposição, selecione um ou mais elementos e abra Profundidade (ícone de camadas) no menu rápido. Use Trazer para frente, Avançar uma posição, Recuar uma posição ou Enviar para trás. A ordem relativa dos elementos selecionados é preservada; suas posições e conexões não mudam. A alteração pode ser desfeita e é salva no projeto.
 
+Abra Camadas no menu rápido para criar e renomear camadas, escolher a camada ativa e alterar sua ordem com as setas. As camadas superiores aparecem à frente das inferiores. Novos elementos entram na camada ativa; duplicatas preservam a camada original. Os comandos de profundidade atuam dentro de cada camada. Mapas antigos começam na camada Principal.
+
 ### Cuidados e observações
 
 Duplicar não cria sincronização entre as cópias. Modificar uma caixa duplicada não atualiza automaticamente a original. Ao duplicar conjuntos grandes, verifique a posição e as conexões antes de continuar.
