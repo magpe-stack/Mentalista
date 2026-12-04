@@ -113,6 +113,8 @@ Cada nó representa uma ideia, assunto ou atividade. O nó inicial é a origem n
 
 Use Insert para um novo nó, Tab para um filho e Enter para um irmão, desde que o foco esteja no Palco e não em um campo de texto. Dê duplo clique na caixa para editar propriedades quando o contexto permitir. Use Ctrl+clique para selecionar mais de uma caixa e Ctrl+A para selecionar todas. Arraste uma caixa selecionada para reposicioná-la.
 
+O nó simples é uma caixa compacta que exibe apenas o título, sem rodapé de botões. Crie-o pelo botão Simples na barra inferior ou por Editar → Criar → Nó simples. Dê duplo clique para editar; selecione a caixa para revelar a porta de conexão. Em Editar → Edição, use Alternar nó simples / convencional para mudar a apresentação sem alterar o conteúdo, a posição ou os elos. Descrições e anexos permanecem nos dados, mas não são exibidos na caixa simples; converta-a novamente para consultar os anexos no mapa. Use Recolher / expandir ramificação para controlar os descendentes. As cores acompanham o tema e podem ser personalizadas.
+
 ### Cuidados e observações
 
 A exclusão pode remover conexões associadas. Confira a seleção antes de usar Delete. Para recuperar alterações recentes, use Desfazer; para estados antigos ou após fechar o aplicativo, consulte Histórico de alterações.

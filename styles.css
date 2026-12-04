@@ -529,3 +529,5 @@ body:not(.light) .node[data-color="slate"] .list-line{fill:var(--node-ink)!impor
   html.mentalista-mobile-platform .mobile-compatibility-card{gap:10px;padding:8px}
   html.mentalista-mobile-platform .mobile-compatibility-logo{width:50px;height:50px}
 }
+
+.node.simple-node .simple-label{pointer-events:none;font-family:var(--node-font,Arial),sans-serif;font-size:var(--node-font-size,15px);letter-spacing:var(--node-letter-spacing,0px);font-weight:600}.node.simple-node .simple-port{opacity:1;pointer-events:all}
