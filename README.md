@@ -214,11 +214,11 @@ Não utilize textos fictícios como fontes de pesquisa ou dados factuais. A extr
 
 ### O que é e quando utilizar
 
-Notas e imagens são anexos associados a nós. A lâmpada à esquerda indica uma nota em formato de post-it; a câmera, abaixo, indica imagem. Os anexos ficam fora da área principal da caixa, conectados visualmente ao nó.
+Notas e imagens são anexos opcionais associados a qualquer nó, inclusive nós simples, emoticons e ícones soltos. A lâmpada à esquerda indica uma nota em formato de post-it; a câmera, abaixo, indica imagem. Os anexos ficam fora da área principal da caixa, conectados visualmente ao nó.
 
 ### Como utilizar, passo a passo
 
-Selecione um nó e use os comandos de imagem ou nota. Escolha uma imagem local compatível ou escreva uma nota; depois abra e recolha o anexo pelo ícone correspondente. O aplicativo ajusta imagens para reduzir o tamanho e procura preservar a proporção original.
+Selecione um elemento e use a lâmpada (nota) ou a câmera (imagem local) no menu rápido. Os comandos também estão disponíveis no menu Editar. Escolha uma imagem local compatível ou escreva uma nota; depois abra e recolha o anexo pelo ícone correspondente. O aplicativo ajusta imagens para reduzir o tamanho e procura preservar a proporção original.
 
 ### Cuidados e observações
 
